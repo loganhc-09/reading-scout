@@ -1,0 +1,5 @@
+config.py
+reading_scout.db
+__pycache__/
+*.pyc
+.DS_Store
