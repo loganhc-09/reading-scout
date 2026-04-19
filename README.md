@@ -6,6 +6,8 @@ A personal reading agent that learns what you care about from your conversations
 
 Built by [Logan Currie](https://loganinthefuture.com). Presented at [AI Recess](https://joinairecess.com).
 
+> **Part of a larger system.** Reading Scout is the learning-loops piece of [Claude Chief of Staff](https://github.com/loganhc-09/claude-chief-of-staff). See [learning-loops.md](https://github.com/loganhc-09/claude-chief-of-staff/blob/main/learning-loops.md) for how it connects to the memory, briefing, and feedback systems.
+
 ---
 
 ## Pick your level
