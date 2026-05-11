@@ -26,8 +26,6 @@ Start with Tier 1. You can always level up later.
 
 No code. No API key. Just Claude.
 
-**[Open the Tier 1 prompt guide →](https://docs.google.com/document/d/XXXXX)**
-
 The short version:
 1. Open Claude (claude.ai or the app) and create a new Project
 2. Upload 2-3 recent meeting transcripts, voice memos, or notes from your week
